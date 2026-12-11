@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 400｜Carved Type Grid: keeps the photograph in the upper half and turns its central object or place into a hard-edged, single-colour silhouette in the lower half, set on warm grey-white. A huge vertical title runs down one column with knife-cut breaks in its strokes; thin hand-ruled frames divide the page into dense, orderly cells, while a large index balances the opposite corner and small vertical captions sit beside the subject. The spot colour follows the strongest hue in the photograph, held vivid against the pale ground. Text may be in any language; Chinese, when used, is in simplified characters, with small English as accompaniment. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-400 or asks for a carved vertical title, single-colour silhouette, ruled exhibition grid or New-Chinese Swiss editorial poster from a photo.",
+  "short_description": "刀刻字格：把照片主色与主体剪影排进竖向巨字展签网格",
+  "zh-CN": {
+    "name": "刀刻字格",
+    "tagline": "把照片主体收成单色剪影，排进竖向巨字与细线网格。",
+    "look": "上半保留原照片的真实质感，下半把核心物件或地点概括成硬边剪影，放在暖灰白底上。照片里最浓的色彩成为单一专色，平涂在主体与字上；粗壮标题竖向贯穿一栏，笔画带刀刻般的断口。细手绘线框把版面密集分区，大号编号在对角压住重心，栏内排着竖向题注、编号和小号英文，像展墙上的说明文字。",
+    "traits": [
+      "单色硬边剪影",
+      "刀刻断口巨字",
+      "竖排分栏网格",
+      "暖灰白底与照片主色",
+      "展签式微字"
+    ],
+    "good": [
+      "轮廓清楚的单个主体：一只猫、一个花瓶、一辆自行车",
+      "主色鲜明的静物或食物：一杯抹茶、一个红色果实",
+      "形状明确的地点或自然景物：一座山、一栋小屋"
+    ],
+    "poor": [
+      "主体混杂、难以提炼单一剪影的拥挤场景",
+      "需要保留照片所有细节或多种颜色的需求",
+      "希望出现大段抒情文字或照片上新增文字的需求"
+    ]
+  },
+  "en": {
+    "name": "Carved Type Grid",
+    "tagline": "Turns the photo’s subject into a single-colour silhouette beneath a towering vertical title and ruled grid.",
+    "look": "The upper half retains the photograph’s natural appearance. Below, its central object or place becomes a hard-edged silhouette on warm grey-white, filled with one spot colour drawn from the photo’s strongest hue. A heavy title runs vertically down a full column, its strokes broken by knife-cut notches. Thin hand-ruled frames divide the page into dense, orderly cells; a large index balances the opposite corner, with vertical captions, numbering and small English alongside, like exhibition labels.",
+    "traits": [
+      "Single-colour hard-edged silhouette",
+      "Knife-cut oversized type",
+      "Vertical ruled grid",
+      "Warm pale ground and photo-led colour",
+      "Exhibition-label microtype"
+    ],
+    "good": [
+      "A single subject with a clear outline: a cat, a vase, a bicycle",
+      "A still life or food with a strong colour: matcha, a red fruit",
+      "A distinct place or natural form: a mountain, a small house"
+    ],
+    "poor": [
+      "Crowded scenes with no single subject to reduce to a silhouette",
+      "Requests to keep every photographic detail or use many colours",
+      "Requests for long reflective copy or added text over the photograph"
+    ]
+  },
+  "ja": {
+    "name": "刻み字の格子",
+    "tagline": "写真の主役を単色のシルエットにし、縦組みの大きな文字と罫線の格子に収めます。",
+    "look": "上半分には写真本来の見え方が残ります。下半分では中心となる物や場所を、温かみのある灰白色の地に硬い輪郭のシルエットとしてまとめます。写真で最も強い色を一色だけ選び、面で塗り、太い題字を一列いっぱいに縦に通して、画線には刃物で刻んだような切れ目を入れます。細い手描きの枠線が密度のある整然とした区画を作り、対角の大きな番号が重心を支え、縦の説明文や小さな英字が展示ラベルのように添えられます。",
+    "traits": [
+      "単色の硬い輪郭のシルエット",
+      "刻み目のある大きな文字",
+      "縦組みの罫線格子",
+      "温かな灰白色と写真由来の色",
+      "展示ラベル風の小さな文字"
+    ],
+    "good": [
+      "輪郭のはっきりした単体：猫、花瓶、自転車",
+      "色が印象的な静物や食べ物：抹茶、赤い果実",
+      "形の明確な場所や自然物：山、小さな家"
+    ],
+    "poor": [
+      "主役を一つのシルエットにまとめにくい混雑した場面",
+      "写真の細部をすべて残したい、または多色にしたい場合",
+      "長い感想文や写真への文字追加を求める場合"
+    ]
+  },
+  "ko": {
+    "name": "칼각 글자격자",
+    "tagline": "사진의 주체를 단색 실루엣으로 줄이고 세로 대형 글자와 선 격자에 배치합니다.",
+    "look": "위쪽 절반에는 사진의 자연스러운 모습이 남습니다. 아래쪽은 핵심 사물이나 장소를 따뜻한 회백색 바탕 위의 또렷한 실루엣으로 정리합니다. 사진에서 가장 강한 색을 한 가지 별색으로 골라 면을 채우고, 굵은 제목은 한 칸 전체를 세로로 내려오며 획에는 칼로 낸 듯한 끊김이 있습니다. 가는 손그림 테두리가 촘촘하고 정돈된 칸을 나누고, 대각선 반대편의 큰 번호가 무게를 맞추며, 세로 설명과 번호, 작은 영어가 전시 라벨처럼 곁들여집니다.",
+    "traits": [
+      "단색의 또렷한 실루엣",
+      "칼자국 같은 대형 글자",
+      "세로 구획 격자",
+      "따뜻한 회백색과 사진의 주조색",
+      "전시 라벨식 작은 글자"
+    ],
+    "good": [
+      "윤곽이 뚜렷한 단일 주체: 고양이, 화병, 자전거",
+      "색이 선명한 정물이나 음식: 말차, 붉은 과일",
+      "형태가 분명한 장소나 자연물: 산, 작은 집"
+    ],
+    "poor": [
+      "하나의 실루엣으로 줄이기 어려운 복잡한 장면",
+      "사진의 세부를 모두 보존하거나 여러 색을 쓰려는 경우",
+      "긴 감상문이나 사진 위에 새 글자를 넣으려는 경우"
+    ]
+  },
+  "ar": {
+    "name": "شبكة الحروف المحفورة",
+    "tagline": "يحوّل العنصر في الصورة إلى هيئة أحادية اللون تحت عنوان رأسي كبير وشبكة من الخطوط.",
+    "look": "يحتفظ النصف العلوي بالمظهر الفوتوغرافي الطبيعي. أما النصف السفلي فيختزل العنصر أو المكان الأبرز إلى هيئة حادة الحواف على أرضية رمادية بيضاء دافئة. يُختار لون واحد من أقوى ألوان الصورة ويُستخدم كتلةً مسطحة، بينما يمتد عنوان ضخم عمودياً في خانة كاملة، وتتخلل حروفه قطوع تشبه أثر النحت بالسكين. تقسم إطارات رفيعة مرسومة باليد المساحة إلى خانات كثيفة ومنظمة، ويوازن رقم كبير في الركن المقابل التكوين، مع تعليقات رأسية وأرقام وإنجليزية صغيرة بطابع بطاقة معرض.",
+    "traits": [
+      "هيئة أحادية اللون حادة الحواف",
+      "حروف ضخمة ذات قطوع محفورة",
+      "شبكة تقسيم رأسية",
+      "أرضية رمادية بيضاء دافئة ولون من الصورة",
+      "كتابة صغيرة كملصق معرض"
+    ],
+    "good": [
+      "عنصر منفرد واضح المحيط: قطة، مزهرية، دراجة",
+      "طبيعة صامتة أو طعام بلون قوي: ماتشا، ثمرة حمراء",
+      "مكان أو عنصر طبيعي واضح الشكل: جبل، منزل صغير"
+    ],
+    "poor": [
+      "مشاهد مزدحمة يصعب اختزالها إلى هيئة واحدة",
+      "طلب الحفاظ على كل تفاصيل الصورة أو استخدام ألوان متعددة",
+      "طلب نص تأملي طويل أو إضافة كتابة فوق الصورة"
+    ]
+  }
+}
